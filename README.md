@@ -1,13 +1,3 @@
-# Test documentation index
-
-The test outcomes and evidence register for MetaTrader5-Phase1 are maintained separately from this raw execution transcript:
-
-- [Test results and acceptance boundaries](docs/testing/TEST_RESULTS.md)
-- [Test evidence register](docs/testing/TEST_EVIDENCE.md)
-
-**Important:** the continuous stability run was configured for six hours but was stopped and accepted after two hours (7,184 successful reads, zero failures). It must not be described as a completed six-hour test. These test results do not constitute overall Phase 1 acceptance.
-
----
 
 Windows PowerShell 5.1
 Copyright (C) Microsoft Corporation. All rights reserved.
